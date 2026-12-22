@@ -9,7 +9,9 @@ httpx>=0.27.0
 
 # AI / LangChain
 langchain>=0.3.0
-langchain-openai>=0.3.0
+# Keep the SDK pair compatible with the shared httpx.AsyncClient and httpx.Timeout.
+langchain-openai==1.6.6
+openai==3.19.2
 langgraph>=0.2.0
 
 # Observability (tracing pipeline sinh Candidate Plan — Phase 4).

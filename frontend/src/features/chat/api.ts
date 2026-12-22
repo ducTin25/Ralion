@@ -6,7 +6,7 @@ import type { ChatPrompt, ChatResponse, StoredConversation } from "@/types/chat"
 // can retrieve evidence and generate an answer.  Its request budget must be
 // longer than the short default used by ordinary CRUD API calls.
 // Bootstrap safety ceiling plus a small network margin; this is not the product latency SLO.
-const CHAT_REQUEST_TIMEOUT_MS = 30_000;
+const CHAT_REQUEST_TIMEOUT_MS = 65_000;
 
 type ChatApiRequest = {
   question: string;
